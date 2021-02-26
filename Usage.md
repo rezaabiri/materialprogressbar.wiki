@@ -3,7 +3,7 @@ for display :
 
 `ProgressMaterial progress = new ProgressMaterial();`
 
-`progress.show();`
+`progress.show(context);`
 
 for dismiss:
 
